@@ -1,5 +1,7 @@
 # Khnum
 
+<img align="right" src="assets/khnum-potter.png" width="300" alt="Khnum shaping a human figure from clay on a potter’s wheel">
+
 Nearly 900 years before the proposed period of 1124–1084 BC for the writing of Genesis ([proposed chronology, timestamp 56:03](https://youtu.be/LJUdGlG0LBg?t=3363)), Khnum was already described in the ancient Egyptian Coffin Texts, Spell 214 (CT III, §§173–174), as a divine creator who fashioned human beings from clay upon his potter's wheel.
 
 Across the ancient world, religious syncretism brought together deities, beliefs and traditions, merging previously distinct religious identities. In Egyptian religion, this could be seen in the identification of different gods with one another, combining their attributes and divine roles. In Semitic religious traditions, a different but comparable process of unification can be observed through covenants: sacred agreements establishing a common religious identity and shared obligations.
@@ -12,7 +14,11 @@ A similar transformation can be observed later in the history of Islam. Accordin
 
 From the merging of beliefs to the formation of religious identities, the history of humanity is deeply intertwined with its attempts to reconcile multiplicity into unity.
 
+<br clear="all">
+
 ## Khnum Client
+
+<img align="left" src="assets/khnum.png" width="112" alt="Blue ram-headed Khnum holding two clay figurines">
 
 Khnum Client is designed to let people contribute spare computing capacity to a shared AI network. Each computer could work on a small piece of a larger task and return the result. Together, many computers could tackle work beyond the capacity of any one machine.
 
